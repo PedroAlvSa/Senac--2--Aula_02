@@ -1,0 +1,25 @@
+import pandas as pd
+
+df = pd.read_excel('./Aula02/vendas_roupas.xlsx')
+print(df.head(10))
+
+print('Total das quantidades de peças vendidas:')
+print()
+print(df['Unidades Vendidas'].sum())
+print()
+print('Valor médio dos preços por unidade:')
+print()
+print(df['Preço por Unidade (R$)'].mean())
+print()
+print('O maior faturamento total entre os produtos: ')
+print()
+print(df['Faturamento Total (R$)'].max())
+print()
+print('O menor faturamento total entre os produtos: ')
+print()
+print(df['Faturamento Total (R$)'].min())
+print()
+print('Os produtos com a classificação Baixa: ')
+print()
+satis = df['Satisfação'] == 'Baixo'
+print(df[satis])
